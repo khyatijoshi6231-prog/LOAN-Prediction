@@ -207,7 +207,7 @@ print(f"✓ Test set: {X_test.shape[0]} samples ({X_test.shape[0]/len(data)*100:
 # ==========================================
 
 print("\n" + "="*80)
-print("⚖️  Step 4: Feature Scaling...")
+print(" Step 4: Feature Scaling...")
 print("="*80)
 
 scaler = StandardScaler()
